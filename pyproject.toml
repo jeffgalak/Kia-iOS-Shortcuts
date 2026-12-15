@@ -3,7 +3,7 @@ name = "python-template"
 version = "0.1.0"
 description = ""
 
-requires-python = ">=3.11"
+requires-python = ">=3.13"
 dependencies = [
     "flask>=3.1.0",
     "hyundai-kia-connect-api>=5.5.1",
